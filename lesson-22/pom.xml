@@ -1,0 +1,12 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>ru.kublab.java</groupId><artifactId>kublab-java-oop</artifactId><version>1.0.0</version></parent>
+  <artifactId>lesson-22</artifactId>
+  <build>
+    <sourceDirectory>${project.basedir}</sourceDirectory>
+    <plugins>
+      <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.0</version>
+        <configuration><includes><include>Main.java</include><include>TaskTests.java</include></includes></configuration></plugin>
+    </plugins>
+  </build>
+</project>
