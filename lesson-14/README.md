@@ -34,6 +34,31 @@
 
     false true
 
+## Тренировочный пример
+
+Создай два независимых объекта. new создаёт отдельный экземпляр. Запись second.on = true меняет поле одной лампы. Обе работают по одному классу, а значения хранятся отдельно.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static class Lamp {
+            boolean on;
+        }
+
+        public static void main(String[] args) {
+            Lamp first = new Lamp();
+            Lamp second = new Lamp();
+            second.on = true;
+            System.out.println(first.on);
+            System.out.println(second.on);
+        }
+    }
+
+Вывод
+
+    false
+    true
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson14/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

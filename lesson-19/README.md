@@ -22,6 +22,29 @@ this указывает на объект, у которого вызван ме
 
     Луна
 
+## Тренировочный пример
+
+Отличи параметр от поля через this. В setTitle имя title у параметра и у поля одинаковое. this.title обозначает поле текущего объекта. Просто title внутри метода обозначает параметр.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static class Book {
+            String title;
+            void setTitle(String title) { this.title = title; }
+        }
+
+        public static void main(String[] args) {
+            Book book = new Book();
+            book.setTitle("Север");
+            System.out.println(book.title);
+        }
+    }
+
+Вывод
+
+    Север
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson19/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

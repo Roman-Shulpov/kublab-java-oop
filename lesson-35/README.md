@@ -22,6 +22,26 @@ List<? extends Number> позволяет читать элементы как N
 
     4
 
+## Тренировочный пример
+
+Прими список разных числовых типов. ? extends Number разрешает передавать список Integer или Double. При чтении элемент известно как минимум Number, у него есть intValue(). Добавлять произвольный Number в такой список нельзя.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static int first(java.util.List<? extends Number> items) {
+            return items.get(0).intValue();
+        }
+
+        public static void main(String[] args) {
+            System.out.println(first(java.util.List.of(7.8, 2.1)));
+        }
+    }
+
+Вывод
+
+    7
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson35/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

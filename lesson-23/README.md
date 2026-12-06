@@ -34,6 +34,26 @@ append запятой после каждой итерации оставит л
 
     (пусто)
 
+## Тренировочный пример
+
+Собери строку по частям. Создай один StringBuilder. Каждый append добавляет данные к уже накопленным. toString возвращает готовую строку, которую можно передать дальше.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        public static void main(String[] args) {
+            StringBuilder message = new StringBuilder();
+            message.append("Место ");
+            message.append(12);
+            String text = message.toString();
+            System.out.println(text);
+        }
+    }
+
+Вывод
+
+    Место 12
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson23/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

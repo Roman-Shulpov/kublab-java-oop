@@ -22,6 +22,29 @@ public даёт доступ отовсюду, private — в пределах �
 
     9
 
+## Тренировочный пример
+
+Открой действие, спрячь состояние. public открывает метод, private скрывает поле, protected доступен в пакете и при наследовании с ограничениями между пакетами. Объявление без модификатора даёт доступ из того же пакета. В примере чтение идёт через публичный метод.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static class Card {
+            private int balance = 10;
+            protected String category = "Учебная";
+            int limit = 100;
+            public int balance() { return balance; }
+        }
+
+        public static void main(String[] args) {
+            System.out.println(new Card().balance());
+        }
+    }
+
+Вывод
+
+    10
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson29/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

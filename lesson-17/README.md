@@ -22,6 +22,27 @@
 
     230
 
+## Тренировочный пример
+
+Передай два значения в метод. В объявлении price и count — параметры. При вызове 120 попадёт в price, а 3 — в count. Порядок аргументов задаётся объявлением.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static int cost(int price, int count) {
+            return price * count;
+        }
+
+        public static void main(String[] args) {
+            int total = cost(120, 3);
+            System.out.println(total);
+        }
+    }
+
+Вывод
+
+    360
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson17/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

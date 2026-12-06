@@ -34,6 +34,24 @@ Integer.parseInt возвращает int. Integer — объектная обё
 
     1
 
+## Тренировочный пример
+
+Преврати текст в целое. Сначала trim() убирает крайние пробелы. Затем статический Integer.parseInt() разбирает цифры и возвращает int. Если строка не содержит допустимое число, он выбрасывает NumberFormatException.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        public static void main(String[] args) {
+            String text = "  +17  ";
+            int number = Integer.parseInt(text.trim());
+            System.out.println(number + 1);
+        }
+    }
+
+Вывод
+
+    18
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson32/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

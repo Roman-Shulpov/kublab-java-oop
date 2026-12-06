@@ -34,6 +34,31 @@
 
     0
 
+## Тренировочный пример
+
+Разложи классы по пакетам. В проекте с Maven создай оба файла внутри src/main/java по указанным путям. package задаёт полное имя класса, а import разрешает обращаться к нему коротким именем. Запусти Main.java.
+
+Для примера с пакетами создай указанные файлы в отдельном проекте.
+
+    // demo/text/Labels.java
+    package demo.text;
+    public class Labels {
+        public static String ready() { return "Готово"; }
+    }
+
+    // demo/app/Main.java
+    package demo.app;
+    import demo.text.Labels;
+    public class Main {
+        public static void main(String[] args) {
+            System.out.println(Labels.ready());
+        }
+    }
+
+Вывод
+
+    Готово
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson28/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

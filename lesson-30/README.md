@@ -22,6 +22,32 @@
 
     Солнце
 
+## Тренировочный пример
+
+Вызови один метод у разных объектов. Обе переменные имеют общий тип. Когда Java видит вызов label(), она выбирает переопределённый метод того объекта, который там фактически хранится.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        interface Item { String label(); }
+        static class Book implements Item {
+            public String label() { return "Книга"; }
+        }
+        static class MapItem implements Item {
+            public String label() { return "Карта"; }
+        }
+
+        public static void main(String[] args) {
+            Item[] items = {new Book(), new MapItem()};
+            for (Item item : items) System.out.println(item.label());
+        }
+    }
+
+Вывод
+
+    Книга
+    Карта
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson30/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

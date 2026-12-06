@@ -34,6 +34,28 @@
 
     20
 
+## Тренировочный пример
+
+Объяви договор через интерфейс. Интерфейс задаёт метод. implements требует, чтобы конкретный класс его реализовал. Переменная типа Notifier может хранить любую подходящую реализацию.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        interface Notifier { void send(String text); }
+        static class ConsoleNotifier implements Notifier {
+            public void send(String text) { System.out.println(text); }
+        }
+
+        public static void main(String[] args) {
+            Notifier notifier = new ConsoleNotifier();
+            notifier.send("Готово");
+        }
+    }
+
+Вывод
+
+    Готово
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson27/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.

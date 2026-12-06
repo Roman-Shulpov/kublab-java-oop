@@ -34,6 +34,33 @@ private даёт классу контроль над полем. Метод wit
 
     0
 
+## Тренировочный пример
+
+Проверь значение при изменении поля. private закрывает поле от внешнего кода. Сеттер принимает новое значение только в допустимом диапазоне. Геттер позволяет посмотреть, какое значение осталось.
+
+Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
+
+    public class Main {
+        static class Lamp {
+            private int level;
+            void setLevel(int value) {
+                if (value >= 0 && value <= 100) level = value;
+            }
+            int getLevel() { return level; }
+        }
+
+        public static void main(String[] args) {
+            Lamp lamp = new Lamp();
+            lamp.setLevel(40);
+            lamp.setLevel(110);
+            System.out.println(lamp.getLevel());
+        }
+    }
+
+Вывод
+
+    40
+
 ## Самопроверка
 
 Открой src/main/java/kublab/lesson18/Main.java, сохрани решение и запусти TaskTests рядом с ним. Сохрани первую строку package, чтобы IntelliJ различала уроки. Дополнительные классы можно объявить в том же файле без public. Печатай только оговорённый результат. После открытых примеров TaskTests отправит Main.java на проверку KubLab. Если все проверки пройдут, скопируй код зачёта из консоли и вставь его в этот урок KubLab.
