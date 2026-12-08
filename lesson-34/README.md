@@ -40,9 +40,11 @@ T — параметр типа. У Box<String> компилятор знает,
 
 Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
 
+    import java.util.ArrayList;
+
     public class Main {
         public static void main(String[] args) {
-            var names = new java.util.ArrayList<String>();
+            var names = new ArrayList<String>();
             names.add("Луна");
             String first = names.get(0);
             System.out.println(first.length());

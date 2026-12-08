@@ -28,10 +28,12 @@
 
 Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
 
+    import java.util.Locale;
+
     public class Main {
         public static void main(String[] args) {
             String label = "Длина";
-            String text = String.format(java.util.Locale.ROOT, "%s %.2f", label, 7.5);
+            String text = String.format(Locale.ROOT, "%s %.2f", label, 7.5);
             System.out.println(text);
         }
     }

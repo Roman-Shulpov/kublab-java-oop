@@ -28,13 +28,15 @@ List<? extends Number> позволяет читать элементы как N
 
 Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
 
+    import java.util.List;
+
     public class Main {
-        static int first(java.util.List<? extends Number> items) {
+        static int first(List<? extends Number> items) {
             return items.get(0).intValue();
         }
 
         public static void main(String[] args) {
-            System.out.println(first(java.util.List.of(7.8, 2.1)));
+            System.out.println(first(List.of(7.8, 2.1)));
         }
     }
 
